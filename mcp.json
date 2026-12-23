@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "google-sheets": {
+      "type": "http",
+      "url": "https://sheetsmcp.googleapis.com/mcp/v1",
+      "auth": {
+        "CLIENT_ID": "48509924412-81hmutigqomavvdciqm1j5hglvue21rv.apps.googleusercontent.com",
+        "scopes": [
+          "https://www.googleapis.com/auth/spreadsheets"
+        ]
+      },
+      "oauth": {
+        "callbackPort": 8787
+      }
+    }
+  }
+}
